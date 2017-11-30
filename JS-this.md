@@ -29,7 +29,7 @@ Test()被window对象调用
     Test();
 ```
 
-2.2 作为对象方法的调用
+## 2.2 作为对象方法的调用
 例如
 ```
    //定义一个User对象，有name和age属性，say指向speak方法
@@ -47,7 +47,7 @@ Test()被window对象调用
     User.say(); //User对象调用speak,speak中的this指向User
 ```
 
-2.3 作为构造函数使用
+## 2.3 作为构造函数使用
 ```
     var name = "李四";
     var age = 88;
